@@ -1,22 +1,27 @@
 # Build prompt
 
-Create a single-page, cinematic WebGL experience called **Kage**: a five-chapter night walk through a fictional Kyoto mountain temple. The result should feel like an editorial art book moving through a live 3D world, not a conventional product landing page.
+Create a single-page, cinematic WebGL experience called **AETHERIS**: a five-chapter journey beyond the visible, moving through an ethereal nocturnal world of light, motion, and atmosphere. The result should feel like an editorial art book moving through a live 3D world, not a conventional product landing page.
 
 ## Experience
 
 - Use a fixed full-viewport Three.js canvas as the environmental layer.
-- Build the temple, torii, stairs, lanterns, moon, terrain, trees, fog, rain, drifting leaves, embers, and atmosphere procedurally.
+- Build the architecture, gateways, stairs, lanterns, moon, terrain, trees, fog, rain, drifting leaves, embers, and atmosphere procedurally.
 - Drive one continuous camera path from page scroll. Each section should feel like a new composed shot rather than a hard scene replacement.
-- Add restrained bloom, film grain, vignette, depth haze, warm shoji light, cold moonlight, and a large vermilion moon.
+- Add restrained bloom, film grain, vignette, depth haze, warm interior light, cold moonlight, and a large vermilion moon.
 - Keep the palette near-black, blue-charcoal, warm amber, bone white, and vermilion.
 
 ## Layout
 
-- Structure the page as a hero, temple threshold, still gardens, sacred craft chapters, afterlight closing, and manifesto footer.
-- Use oversized left-aligned English headings, large vertical Japanese display type, small technical labels, chapter numbers, fine rules, and generous negative space.
-- Layer generated cinematic stills into editorial cards and use alpha-preserving WebP cutouts of grass, maple branches, sakura, stones, walls, ruins, bushes, hills, pines, and lanterns at the bottom of the active viewport.
+- Structure the page as a hero, an opening threshold, a drifting middle passage, a chapter atlas, an afterlight closing, and a manifesto footer.
+- Use oversized left-aligned headings, large vertical display type, small technical labels, chapter numbers, fine rules, and generous negative space.
+- Layer generated cinematic stills into editorial cards and use alpha-preserving WebP cutouts of grass, branches, stones, walls, ruins, bushes, hills, pines, and lanterns at the bottom of the active viewport.
 - Foreground layers should arrive at full visual opacity, remain pinned while their section is active, then fade and blur away during the handoff.
 - Center any play icon within the image frame itself, excluding the caption area.
+
+## Typography
+
+- Set display type in an elegant, high-contrast serif and the interface in a clean, neutral sans.
+- Self-host both as latin-subset woff2 files and drive every family through a small set of CSS custom properties, so the type loads reliably in production with no remote requests.
 
 ## Motion
 
