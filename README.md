@@ -2,7 +2,7 @@
 
 A journey beyond the visible — an interactive, five-chapter WebGL experience rendered live in Three.js and layered with cinematic generated imagery. Step beyond the familiar into a world shaped by light, motion, and atmosphere.
 
-![AETHERIS preview](assets/kage-preview.webp)
+![AETHERIS preview](assets/aetheris-preview.png)
 
 ## What it does
 
